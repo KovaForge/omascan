@@ -1,5 +1,7 @@
 # OmaScan
 
+![OmaScan](docs/screenshot.png)
+
 AI-native Omarchy document scanner with auto-crop, auto-rotate, searchable PDF/A OCR, and human-approved DocControl filing.
 
 ## Features
