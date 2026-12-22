@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=OmaScan
+Comment=AI-native document scanner with auto-crop, auto-rotate, OCR, and DocControl filing
+Exec=omascan %f
+Icon=omascan
+Terminal=false
+Categories=Office;Graphics;Scanning;Utility;
+MimeType=application/pdf;image/png;image/jpeg;
+StartupWMClass=omascan
